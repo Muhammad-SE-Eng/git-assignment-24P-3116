@@ -18,7 +18,6 @@ public class Student {
 
         return sum / marks.length;
     }
-}
 
     String grade() {
         double avg = average();
@@ -33,3 +32,4 @@ public class Student {
             return "F";
         }
     }
+}
