@@ -19,3 +19,17 @@ public class Student {
         return sum / marks.length;
     }
 }
+
+    String grade() {
+        double avg = average();
+
+        if (avg >= 85) {
+            return "A";
+        } else if (avg >= 70) {
+            return "B";
+        } else if (avg >= 50) {
+            return "C";
+        } else {
+            return "F";
+        }
+    }
